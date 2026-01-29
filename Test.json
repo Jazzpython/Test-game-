@@ -1,0 +1,11 @@
+<!DOCTYPE html>
+<html>
+<body>
+  <div id="game"></div>
+  <script>
+    let gameData = {/* paste your JSON here */};
+    document.getElementById('game').innerText = JSON.stringify(gameData, null, 2); // Start simple
+    // Add logic: e.g., if(gameData.rooms) { /* render rooms */ }
+  </script>
+</body>
+</html>
